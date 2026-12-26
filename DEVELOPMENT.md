@@ -1,8 +1,8 @@
-# 開発メモ — いろ日記 サポートサイト
+# 開発メモ — Irodrop（旧いろ日記） サポートサイト
 
 最終更新: 2026-12-14（Claude）
 
-いろ日記（リポジトリ `jirudog/moodpalette`）のサポート・プライバシーポリシー・利用規約ページ。GitHub Pages で公開: https://jirudog.github.io/moodpalette-support/
+Irodrop（旧いろ日記）（リポジトリ `jirudog/moodpalette`）のサポート・プライバシーポリシー・利用規約ページ。GitHub Pages で公開: https://jirudog.github.io/moodpalette-support/
 
 - **既定ブランチは `gh-pages`**（push するとそのまま公開される）。このリポジトリは公開（public）なので、秘密情報を書かないこと
 - ファイル: `index.html`（サポート）、`privacy.html`、`terms.html`、`style.css`
